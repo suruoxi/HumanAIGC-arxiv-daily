@@ -3,7 +3,7 @@ layout: default
 ---
 
 # HumanAIGC Research Papers
-### Updated on 2026.10.12
+### Updated on 2026.10.19
 <details>
 
 <summary> Talking Face </summary>
